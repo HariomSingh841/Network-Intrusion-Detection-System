@@ -1,0 +1,31 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Runtime data and captured network traffic
+data/
+*.pcap
+*.pcapng
+src/alerts.db
+*.db
+
+# Training and experiment artifacts
+reports/*/logs/
+experiments/catboost_info/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+
+# Missing model artifact
+**/binary_models/rf_model_v1.pkl
+
+# Missing SHAP model artifact
+**/models/shap_explainer.pkl
